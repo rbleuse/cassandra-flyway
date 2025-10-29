@@ -26,7 +26,7 @@ dependencies {
 	implementation("org.jetbrains.kotlin:kotlin-reflect")
 	implementation("com.ing.data:cassandra-jdbc-wrapper:4.13.0")
 
-	implementation("org.springframework:spring-jdbc")
+	// implementation("org.springframework:spring-jdbc")
 
 	testImplementation("org.springframework.boot:spring-boot-starter-test")
 	testImplementation("org.springframework.boot:spring-boot-testcontainers")
